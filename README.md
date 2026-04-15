@@ -5,7 +5,7 @@ TCP port scanner with banner grabbing and ASCII topology mapping.
 ## Install
 
 ```bash
-pip install -e .
+pip install git+https://github.com/xelnaga-ix/ghost-scanner.git
 ```
 
 ## Usage
